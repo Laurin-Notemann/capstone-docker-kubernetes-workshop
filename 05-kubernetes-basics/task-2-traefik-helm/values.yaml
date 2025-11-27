@@ -1,0 +1,47 @@
+# Traefik Helm Chart Values
+# Custom configuration for workshop
+
+# Enable dashboard
+dashboard:
+  enabled: true
+
+# Service configuration
+service:
+  type: LoadBalancer
+
+# Ports
+ports:
+  web:
+    port: 8000
+    expose: true
+    exposedPort: 80
+    protocol: TCP
+  websecure:
+    port: 8443
+    expose: true
+    exposedPort: 443
+    protocol: TCP
+    tls:
+      enabled: true
+
+# Enable Kubernetes Ingress provider
+providers:
+  kubernetesIngress:
+    enabled: true
+    allowExternalNameServices: true
+
+# Logs
+logs:
+  general:
+    level: INFO
+  access:
+    enabled: true
+
+# Resources (adjust based on cluster size)
+resources:
+  requests:
+    cpu: "100m"
+    memory: "128Mi"
+  limits:
+    cpu: "500m"
+    memory: "256Mi"

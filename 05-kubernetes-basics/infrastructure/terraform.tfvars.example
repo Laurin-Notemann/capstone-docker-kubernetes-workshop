@@ -1,0 +1,11 @@
+# GCP Project ID (required)
+project_id = "your-gcp-project-id"
+
+# Number of students (creates this many namespaces)
+student_count = 10
+
+# Optional overrides
+# region       = "europe-west1"
+# zone         = "europe-west1-b"
+# node_count   = 2
+# machine_type = "e2-medium"

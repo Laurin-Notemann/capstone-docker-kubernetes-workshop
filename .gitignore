@@ -37,3 +37,27 @@ logs/
 # Build outputs
 build/
 out/
+
+# Bun
+bun.lockb
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+terraform.tfvars
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform generated files
+**/student-configs/
+
+# Let's Encrypt
+letsencrypt/
+acme.json
+
+aiprompt.md
