@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Magic - Full Stack App</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        max-width: 600px;
+        margin: 50px auto;
+        padding: 20px;
+      }
+      .card {
+        background: #f5f5f5;
+        padding: 20px;
+        border-radius: 8px;
+        margin: 15px 0;
+      }
+      button {
+        padding: 10px 20px;
+        font-size: 16px;
+        cursor: pointer;
+        margin-right: 10px;
+        margin-bottom: 10px;
+      }
+      #status {
+        padding: 10px;
+        border-radius: 4px;
+        margin-top: 10px;
+      }
+      .healthy {
+        background: #d4edda;
+        color: #155724;
+      }
+      .unhealthy {
+        background: #f8d7da;
+        color: #721c24;
+      }
+      code {
+        background: #e0e0e0;
+        padding: 2px 6px;
+        border-radius: 4px;
+      }
+      input {
+        padding: 8px;
+        font-size: 14px;
+        margin-right: 10px;
+      }
+      #visits-list {
+        margin-top: 10px;
+      }
+      .visit-item {
+        padding: 8px;
+        background: #fff;
+        margin: 5px 0;
+        border-radius: 4px;
+        border: 1px solid #ddd;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>The Magic</h1>
+
+    <div class="card">
+      <p><strong>API URL:</strong> <code id="api-url">Loading...</code></p>
+    </div>
+
+    <div class="card">
+      <h3>Backend Health</h3>
+      <button id="health-btn">Check Health</button>
+      <div id="status"></div>
+    </div>
+
+    <div class="card">
+      <h3>Database Setup</h3>
+      <button id="init-btn">Initialize Database</button>
+      <p id="init-status"></p>
+    </div>
+
+    <div class="card">
+      <h3>Visits</h3>
+      <input type="text" id="name-input" placeholder="Your name" />
+      <button id="visit-btn">Record Visit</button>
+      <button id="load-btn">Load Visits</button>
+      <div id="visits-list"></div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

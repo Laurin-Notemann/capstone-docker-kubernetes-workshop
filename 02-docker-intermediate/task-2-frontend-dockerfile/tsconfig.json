@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "types": ["bun-types", "vite/client"],
+    "module": "ESNext",
+    "target": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true
+  }
+}
