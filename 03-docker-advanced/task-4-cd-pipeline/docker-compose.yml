@@ -1,0 +1,17 @@
+services:
+  app:
+    image: ${DOCKER_IMAGE:-cd-app:latest}
+    container_name: cd-app
+    restart: unless-stopped
+    networks:
+      - traefik-public
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.cdapp.rule=Host(`cd.yourdomain.com`)"
+      - "traefik.http.routers.cdapp.entrypoints=websecure"
+      - "traefik.http.routers.cdapp.tls.certresolver=letsencrypt"
+      - "traefik.http.services.cdapp.loadbalancer.server.port=3000"
+
+networks:
+  traefik-public:
+    external: true
