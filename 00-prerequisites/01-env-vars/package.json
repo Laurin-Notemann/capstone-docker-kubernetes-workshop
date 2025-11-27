@@ -1,0 +1,10 @@
+{
+  "name": "env-vars-exercise",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "bun index.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  }
+}
