@@ -1,0 +1,14 @@
+# This is a starter file with some parts missing.
+# Complete the TODO sections.
+
+apiVersion: v1
+kind: Service
+metadata:
+  name: k8s-demo
+spec:
+  # TODO: Add type: NodePort
+  selector:
+    app: k8s-demo
+  ports:
+    - port: 80
+      targetPort: 3000
